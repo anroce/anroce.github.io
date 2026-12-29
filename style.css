@@ -52,7 +52,7 @@ section { padding: 56px 0; }
 .posts .arrow { color: var(--dim); transition: color .2s, transform .25s; }
 .posts a:hover .arrow { color: var(--accent); transform: translateX(4px); }
 
-.about { color: #c9c9c9; max-width: 560px; }
+.about { color: var(--body-text); max-width: 560px; }
 .contact { font-size: 13px; margin-top: 24px; }
 
 footer {
@@ -65,15 +65,15 @@ footer {
 article { padding: 72px 0 40px; }
 article .meta { font-size: 13px; margin-bottom: 20px; }
 article h1 { font-size: 32px; font-weight: 600; line-height: 1.4; margin-bottom: 40px; }
-article p { color: #d4d4d4; margin-bottom: 24px; }
+article p { color: var(--body-text); margin-bottom: 24px; }
 article h2 { font-size: 20px; font-weight: 600; margin: 44px 0 16px; }
 article code {
   font-family: "SF Mono", ui-monospace, Menlo, monospace; font-size: .88em;
-  background: #1a1a1a; border: 1px solid var(--line);
+  background: var(--code-bg); border: 1px solid var(--line);
   padding: 2px 7px; border-radius: 4px;
 }
 article pre {
-  background: #111; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--code-bg); border: 1px solid var(--line); border-radius: 8px;
   padding: 20px 22px; overflow-x: auto; margin-bottom: 24px;
 }
 article pre code { background: none; border: none; padding: 0; font-size: 14px; line-height: 1.7; }
