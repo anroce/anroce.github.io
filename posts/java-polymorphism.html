@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Java 笔记：方法多态，变量不多态 · Red-Forest</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="/">RED<span>—</span>FOREST</a>
+    <nav>
+      <a href="/#posts">文章</a>
+      <a href="/#about">关于</a>
+      <a href="https://github.com/anroce">GitHub</a>
+    </nav>
+  </header>
+
+  <article>
+    <p class="meta mono dim">2026-12-25 · Java</p>
+    <h1>Java 笔记：方法多态，变量不多态</h1>
+    <p>最近在系统学 Java，多态这块有个容易踩的坑，记下来。</p>
+    <pre><code>class Animal {
+    String name = "animal";
+    void speak() { System.out.println("..."); }
+}
+class Dog extends Animal {
+    String name = "dog";
+    @Override void speak() { System.out.println("汪"); }
+}
+
+Animal a = new Dog();
+a.speak();              // 汪 —— 方法看实际对象
+System.out.println(a.name); // animal —— 变量看声明类型</code></pre>
+    <h2>为什么</h2>
+    <p>实例方法调用是运行时动态绑定的，JVM 按对象的实际类型找方法；但字段访问是编译期就定好的，按引用声明的类型取。子类同名字段不是「覆盖」，而是把父类字段「藏」了起来（field hiding），两个字段在对象里同时存在。</p>
+    <p>一句话：<code>方法多态，变量不多态</code>。实际写代码时尽量别在子类里声明和父类同名的字段，省得给自己挖坑。</p>
+  </article>
+
+  <a class="back mono" href="/">← 返回首页</a>
+
+  <footer>
+    <span class="mono dim">© 2026 Red-Forest</span>
+    <span class="mono dim">Built with plain HTML · Hosted on GitHub Pages</span>
+  </footer>
+</div>
+</body>
+</html>
