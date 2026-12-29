@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Red-Forest — Notes</title>
 <meta name="description" content="Red-Forest 的个人博客：代码、工具与日常记录。">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 <script>var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);</script>
 </head>
 <body>
@@ -63,8 +63,7 @@
   if (saved) document.documentElement.setAttribute('data-theme', saved);
   document.getElementById('theme-toggle').addEventListener('click', function () {
     var root = document.documentElement;
-    var dark = root.getAttribute('data-theme') === 'dark' ||
-      (!root.getAttribute('data-theme') && matchMedia('(prefers-color-scheme: dark)').matches);
+    var dark = root.getAttribute('data-theme') === 'dark';
     var next = dark ? 'light' : 'dark';
     root.setAttribute('data-theme', next);
     localStorage.setItem('theme', next);
