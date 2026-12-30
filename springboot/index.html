@@ -6,7 +6,7 @@
 <title>Spring Boot 学习笔记 · Red-Forest</title>
 <meta name="description" content="Spring Boot 学习笔记：按主题分类整理，从入门到部署。">
 <script>var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);</script>
-<link rel="stylesheet" href="../style.css?v=5">
+<link rel="stylesheet" href="../style.css?v=6">
 </head>
 <body>
 <div class="wrap">
@@ -27,60 +27,76 @@
   </section>
 
   <section class="cat">
-    <div class="section-head"><span class="mono">01</span><h2>入门基础</h2><div class="line"></div></div>
+    <div class="section-head"><span class="mono">01</span><h2>Spring Core</h2><div class="line"></div></div>
     <ul class="topics">
       <li><a href="ioc-di.html">IoC 与依赖注入：Spring 的核心思想</a><span class="tag mono">已写</span></li>
-      <li class="planned">项目结构与启动流程：@SpringBootApplication 拆解</li>
-      <li class="planned">配置文件：application.yml 与多环境 Profile</li>
       <li class="planned">Bean 的作用域与生命周期</li>
+      <li class="planned">组件扫描与配置类 @Configuration</li>
+      <li class="planned">AOP 面向切面编程</li>
     </ul>
   </section>
-
   <section class="cat">
-    <div class="section-head"><span class="mono">02</span><h2>Web 开发</h2><div class="line"></div></div>
+    <div class="section-head"><span class="mono">02</span><h2>Spring Boot 基础</h2><div class="line"></div></div>
+    <ul class="topics">
+      <li class="planned">Spring Initializr 与项目结构</li>
+      <li class="planned">自动配置原理与 Starter</li>
+      <li class="planned">配置文件：application.yml 与 Profile</li>
+      <li class="planned">Actuator 监控与健康检查</li>
+    </ul>
+  </section>
+  <section class="cat">
+    <div class="section-head"><span class="mono">03</span><h2>Web 与 REST</h2><div class="line"></div></div>
     <ul class="topics">
       <li class="planned">REST API：@RestController 与请求映射</li>
-      <li class="planned">参数校验：Bean Validation 实战</li>
+      <li class="planned">DTO 与参数校验 Bean Validation</li>
       <li class="planned">统一响应与全局异常处理</li>
       <li class="planned">拦截器、过滤器与跨域 CORS</li>
+      <li class="planned">API 文档：OpenAPI / Swagger</li>
     </ul>
   </section>
-
   <section class="cat">
-    <div class="section-head"><span class="mono">03</span><h2>数据访问</h2><div class="line"></div></div>
+    <div class="section-head"><span class="mono">04</span><h2>数据访问</h2><div class="line"></div></div>
     <ul class="topics">
       <li class="planned">Spring Data JPA 入门</li>
       <li class="planned">MyBatis 整合与动态 SQL</li>
       <li class="planned">事务管理：@Transactional 的坑</li>
       <li class="planned">Redis 缓存：Cache 抽象与实战</li>
+      <li class="planned">数据库迁移：Flyway</li>
     </ul>
   </section>
-
   <section class="cat">
-    <div class="section-head"><span class="mono">04</span><h2>安全</h2><div class="line"></div></div>
+    <div class="section-head"><span class="mono">05</span><h2>安全</h2><div class="line"></div></div>
     <ul class="topics">
       <li class="planned">Spring Security 基础：认证与授权</li>
       <li class="planned">JWT 登录实战</li>
+      <li class="planned">OAuth2 入门</li>
       <li class="planned">密码加密与权限注解</li>
     </ul>
   </section>
-
   <section class="cat">
-    <div class="section-head"><span class="mono">05</span><h2>进阶特性</h2><div class="line"></div></div>
+    <div class="section-head"><span class="mono">06</span><h2>测试</h2><div class="line"></div></div>
     <ul class="topics">
-      <li class="planned">AOP 面向切面编程</li>
-      <li class="planned">定时任务与异步 @Async</li>
-      <li class="planned">消息队列：RabbitMQ / Kafka 入门</li>
-      <li class="planned">Actuator 监控与健康检查</li>
+      <li class="planned">JUnit 5 与 Mockito</li>
+      <li class="planned">MockMvc 接口测试</li>
+      <li class="planned">切片测试与 Testcontainers</li>
     </ul>
   </section>
-
   <section class="cat">
-    <div class="section-head"><span class="mono">06</span><h2>测试与部署</h2><div class="line"></div></div>
+    <div class="section-head"><span class="mono">07</span><h2>消息与微服务</h2><div class="line"></div></div>
     <ul class="topics">
-      <li class="planned">单元测试与 MockMvc</li>
-      <li class="planned">打包部署：jar 与 Docker</li>
+      <li class="planned">定时任务与异步 @Async</li>
+      <li class="planned">消息队列：RabbitMQ / Kafka 入门</li>
+      <li class="planned">Spring Cloud 与微服务拆分</li>
+      <li class="planned">服务调用与熔断限流</li>
+    </ul>
+  </section>
+  <section class="cat">
+    <div class="section-head"><span class="mono">08</span><h2>可观测与部署</h2><div class="line"></div></div>
+    <ul class="topics">
       <li class="planned">日志配置与排查</li>
+      <li class="planned">指标与链路追踪</li>
+      <li class="planned">打包部署：jar 与 Docker</li>
+      <li class="planned">CI/CD 与云部署</li>
     </ul>
   </section>
 

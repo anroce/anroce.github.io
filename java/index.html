@@ -6,7 +6,7 @@
 <title>Java 学习笔记 · Red-Forest</title>
 <meta name="description" content="Java 学习笔记：按主题分类整理，从面向对象到 JVM。">
 <script>var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);</script>
-<link rel="stylesheet" href="../style.css?v=5">
+<link rel="stylesheet" href="../style.css?v=6">
 </head>
 <body>
 <div class="wrap">
@@ -27,46 +27,44 @@
   </section>
 
   <section class="cat">
-    <div class="section-head"><span class="mono">01</span><h2>面向对象</h2><div class="line"></div></div>
+    <div class="section-head"><span class="mono">01</span><h2>语言基础</h2><div class="line"></div></div>
+    <ul class="topics">
+      <li class="planned">JDK 与工具链：javac / java / jar、Maven 与 Gradle</li>
+      <li class="planned">基本类型与包装类：自动装箱的坑</li>
+      <li class="planned">String 不可变性与字符串池</li>
+      <li class="planned">数组、流程控制与方法</li>
+      <li class="planned">枚举与注解</li>
+    </ul>
+  </section>
+  <section class="cat">
+    <div class="section-head"><span class="mono">02</span><h2>面向对象</h2><div class="line"></div></div>
     <ul class="topics">
       <li><a href="../posts/java-polymorphism.html">方法多态，变量不多态</a><span class="tag mono">已写</span></li>
       <li class="planned">抽象类 vs 接口：怎么选</li>
       <li class="planned">重写 vs 重载</li>
       <li class="planned">封装、继承与访问修饰符</li>
-      <li class="planned">内部类与匿名类</li>
+      <li class="planned">内部类、Record 与 Sealed 类</li>
     </ul>
   </section>
-
   <section class="cat">
-    <div class="section-head"><span class="mono">02</span><h2>基础语法与类型</h2><div class="line"></div></div>
+    <div class="section-head"><span class="mono">03</span><h2>集合与泛型</h2><div class="line"></div></div>
     <ul class="topics">
-      <li class="planned">基本类型与包装类：自动装箱的坑</li>
-      <li class="planned">String 不可变性与字符串池</li>
-      <li class="planned">枚举与注解</li>
       <li class="planned">泛型：类型擦除与通配符</li>
-    </ul>
-  </section>
-
-  <section class="cat">
-    <div class="section-head"><span class="mono">03</span><h2>集合框架</h2><div class="line"></div></div>
-    <ul class="topics">
       <li class="planned">ArrayList vs LinkedList</li>
       <li class="planned">HashMap 原理：哈希、扩容与红黑树</li>
       <li class="planned">HashSet 与 equals/hashCode 契约</li>
-      <li class="planned">迭代器与 fail-fast</li>
+      <li class="planned">Lambda、Stream API 与 Optional</li>
     </ul>
   </section>
-
   <section class="cat">
     <div class="section-head"><span class="mono">04</span><h2>异常与 IO</h2><div class="line"></div></div>
     <ul class="topics">
       <li class="planned">受检异常 vs 运行时异常</li>
       <li class="planned">try-with-resources</li>
       <li class="planned">字节流、字符流与 NIO</li>
-      <li class="planned">序列化</li>
+      <li class="planned">序列化与文件操作</li>
     </ul>
   </section>
-
   <section class="cat">
     <div class="section-head"><span class="mono">05</span><h2>多线程与并发</h2><div class="line"></div></div>
     <ul class="topics">
@@ -74,17 +72,16 @@
       <li class="planned">synchronized 与 volatile</li>
       <li class="planned">线程池：参数与拒绝策略</li>
       <li class="planned">Lock、AQS 与并发集合</li>
+      <li class="planned">虚拟线程（Java 21）</li>
     </ul>
   </section>
-
   <section class="cat">
-    <div class="section-head"><span class="mono">06</span><h2>JVM 与新特性</h2><div class="line"></div></div>
+    <div class="section-head"><span class="mono">06</span><h2>JVM 与现代 Java</h2><div class="line"></div></div>
     <ul class="topics">
       <li class="planned">JVM 内存结构与类加载</li>
       <li class="planned">垃圾回收：算法与收集器</li>
-      <li class="planned">Lambda 与 Stream API</li>
-      <li class="planned">Optional 与新日期时间 API</li>
-      <li class="planned">虚拟线程（Java 21）</li>
+      <li class="planned">模式匹配与新日期时间 API</li>
+      <li class="planned">性能排查：GC 日志与堆分析</li>
     </ul>
   </section>
 

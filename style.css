@@ -120,3 +120,15 @@ section.cat { padding: 36px 0 8px; }
   font-size: 11px; color: var(--accent);
   border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px;
 }
+
+/* layout polish */
+nav { display: flex; align-items: center; }
+section { padding: 44px 0; }
+.hero { padding: 80px 0 64px; }
+@media (max-width: 560px) {
+  header { padding: 28px 0 22px; }
+  nav a { margin-left: 18px; font-size: 13px; }
+  #theme-toggle { margin-left: 18px; padding: 6px 10px; }
+  .logo { font-size: 13px; letter-spacing: .12em; }
+  section { padding: 36px 0; }
+}
