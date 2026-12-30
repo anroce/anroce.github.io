@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>技术笔记 · Red-Forest</title>
+<meta name="description" content="技术学习笔记：Java、Spring Boot，以及之后陆续加入的其他技术。">
+<script>var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);</script>
+<link rel="stylesheet" href="../style.css?v=5">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="/">RED<span>—</span>FOREST</a>
+    <nav>
+      <a href="/#posts">文章</a>
+      <a href="/tech/">技术</a>
+      <a href="/#about">关于</a>
+      <button type="button" id="theme-toggle" class="mono" aria-label="切换主题">◐</button>
+    </nav>
+  </header>
+
+  <section class="hero" style="padding:72px 0 40px">
+    <p class="mono dim">~/notes/tech</p>
+    <h1 style="font-size:36px">技术笔记</h1>
+    <p class="sub">所有技术类学习笔记的总入口。每个技术一个大类，下面再分小类；新技术学到哪加到哪。</p>
+  </section>
+
+  <section class="cat">
+    <div class="section-head"><span class="mono">01</span><h2>后端</h2><div class="line"></div></div>
+    <ul class="topics">
+      <li><a href="../java/">Java 学习笔记</a><span class="tag mono">6 小类</span></li>
+      <li><a href="../springboot/">Spring Boot 学习笔记</a><span class="tag mono">6 小类</span></li>
+      <li class="planned">数据库：MySQL / Redis</li>
+      <li class="planned">消息队列与中间件</li>
+    </ul>
+  </section>
+
+  <section class="cat">
+    <div class="section-head"><span class="mono">02</span><h2>前端</h2><div class="line"></div></div>
+    <ul class="topics">
+      <li class="planned">HTML / CSS / JavaScript</li>
+      <li class="planned">Vue / React</li>
+    </ul>
+  </section>
+
+  <section class="cat">
+    <div class="section-head"><span class="mono">03</span><h2>工具与运维</h2><div class="line"></div></div>
+    <ul class="topics">
+      <li class="planned">Git 与 GitHub</li>
+      <li class="planned">Linux 与 Shell</li>
+      <li class="planned">Docker 与部署</li>
+      <li class="planned">网络与代理工具</li>
+    </ul>
+  </section>
+
+  <a class="back mono" href="/">← 返回首页</a>
+
+  <footer>
+    <span class="mono dim">© 2026 Red-Forest</span>
+    <span class="mono dim">Built with plain HTML · Hosted on GitHub Pages</span>
+  </footer>
+</div>
+<script>
+(function () {
+  var saved = localStorage.getItem('theme');
+  if (saved) document.documentElement.setAttribute('data-theme', saved);
+  document.getElementById('theme-toggle').addEventListener('click', function () {
+    var root = document.documentElement;
+    var dark = root.getAttribute('data-theme') === 'dark';
+    var next = dark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+  });
+})();
+</script>
+</body>
+</html>
