@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IoC 与依赖注入：Spring 的核心思想 · Red-Forest</title>
+<script>var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);</script>
+<link rel="stylesheet" href="../style.css?v=5">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="/">RED<span>—</span>FOREST</a>
+    <nav>
+      <a href="/#posts">文章</a>
+      <a href="/springboot/">Spring Boot</a>
+      <a href="/#about">关于</a>
+      <button type="button" id="theme-toggle" class="mono" aria-label="切换主题">◐</button>
+    </nav>
+  </header>
+
+  <article>
+    <p class="meta mono dim">2026-12-30 · Spring Boot / 入门基础</p>
+    <h1>IoC 与依赖注入：Spring 的核心思想</h1>
+    <p>学 Spring Boot 之前，先搞懂两个词：IoC（控制反转）和 DI（依赖注入）。它们是同一件事的两面。</p>
+    <h2>没有 Spring 时</h2>
+    <p>对象自己负责创建依赖：</p>
+    <pre><code>class OrderService {
+    private OrderRepository repo = new MySqlOrderRepository();
+}</code></pre>
+    <p>问题很明显：OrderService 和 MySqlOrderRepository 写死了，想换实现、想写单元测试 mock，都得改代码。</p>
+    <h2>有了 Spring 之后</h2>
+    <pre><code>@Service
+class OrderService {
+    private final OrderRepository repo;
+    OrderService(OrderRepository repo) {  // 构造器注入
+        this.repo = repo;
+    }
+}</code></pre>
+    <p>对象不再自己 new 依赖，而是由 Spring 容器创建好、塞进来——这就是<strong>依赖注入</strong>。控制权从「对象自己」反转到了「容器」，所以叫<strong>控制反转（IoC）</strong>。被容器管理的对象叫 Bean。</p>
+    <h2>三种注入方式</h2>
+    <p>构造器注入（推荐，依赖不可变、方便测试）、Setter 注入、字段注入（<code>@Autowired</code> 直接标字段，简洁但不推荐，隐藏了依赖关系）。</p>
+    <p>一句话总结：<strong>IoC 是思想，DI 是实现手段，Bean 是被管理的对象。</strong></p>
+  </article>
+
+  <a class="back mono" href="/springboot/">← 返回 Spring Boot 目录</a>
+
+  <footer>
+    <span class="mono dim">© 2026 Red-Forest</span>
+    <span class="mono dim">Built with plain HTML · Hosted on GitHub Pages</span>
+  </footer>
+</div>
+<script>
+(function () {
+  var saved = localStorage.getItem('theme');
+  if (saved) document.documentElement.setAttribute('data-theme', saved);
+  document.getElementById('theme-toggle').addEventListener('click', function () {
+    var root = document.documentElement;
+    var dark = root.getAttribute('data-theme') === 'dark';
+    var next = dark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+  });
+})();
+</script>
+</body>
+</html>

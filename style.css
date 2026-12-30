@@ -105,3 +105,18 @@ article pre code { background: none; border: none; padding: 0; font-size: 14px; 
   .posts a { gap: 16px; }
   .posts .date { display: none; }
 }
+
+/* category pages */
+section.cat { padding: 36px 0 8px; }
+.topics { list-style: none; }
+.topics li {
+  display: flex; align-items: baseline; gap: 14px;
+  padding: 14px 4px; border-bottom: 1px solid var(--line); font-size: 16px;
+}
+.topics li a { flex: 1; transition: padding-left .25s ease; }
+.topics li a:hover { padding-left: 10px; color: var(--accent); }
+.topics .planned { color: var(--dim); }
+.topics .tag {
+  font-size: 11px; color: var(--accent);
+  border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px;
+}

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spring Boot 学习笔记 · Red-Forest</title>
+<meta name="description" content="Spring Boot 学习笔记：按主题分类整理，从入门到部署。">
+<script>var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);</script>
+<link rel="stylesheet" href="../style.css?v=5">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="/">RED<span>—</span>FOREST</a>
+    <nav>
+      <a href="/#posts">文章</a>
+      <a href="/springboot/">Spring Boot</a>
+      <a href="/#about">关于</a>
+      <button type="button" id="theme-toggle" class="mono" aria-label="切换主题">◐</button>
+    </nav>
+  </header>
+
+  <section class="hero" style="padding:72px 0 40px">
+    <p class="mono dim">~/notes/spring-boot</p>
+    <h1 style="font-size:36px">Spring Boot 学习笔记</h1>
+    <p class="sub">按主题拆成小类，学到哪写到哪。带链接的是已写完的，其余是计划中的路线图。</p>
+  </section>
+
+  <section class="cat">
+    <div class="section-head"><span class="mono">01</span><h2>入门基础</h2><div class="line"></div></div>
+    <ul class="topics">
+      <li><a href="ioc-di.html">IoC 与依赖注入：Spring 的核心思想</a><span class="tag mono">已写</span></li>
+      <li class="planned">项目结构与启动流程：@SpringBootApplication 拆解</li>
+      <li class="planned">配置文件：application.yml 与多环境 Profile</li>
+      <li class="planned">Bean 的作用域与生命周期</li>
+    </ul>
+  </section>
+
+  <section class="cat">
+    <div class="section-head"><span class="mono">02</span><h2>Web 开发</h2><div class="line"></div></div>
+    <ul class="topics">
+      <li class="planned">REST API：@RestController 与请求映射</li>
+      <li class="planned">参数校验：Bean Validation 实战</li>
+      <li class="planned">统一响应与全局异常处理</li>
+      <li class="planned">拦截器、过滤器与跨域 CORS</li>
+    </ul>
+  </section>
+
+  <section class="cat">
+    <div class="section-head"><span class="mono">03</span><h2>数据访问</h2><div class="line"></div></div>
+    <ul class="topics">
+      <li class="planned">Spring Data JPA 入门</li>
+      <li class="planned">MyBatis 整合与动态 SQL</li>
+      <li class="planned">事务管理：@Transactional 的坑</li>
+      <li class="planned">Redis 缓存：Cache 抽象与实战</li>
+    </ul>
+  </section>
+
+  <section class="cat">
+    <div class="section-head"><span class="mono">04</span><h2>安全</h2><div class="line"></div></div>
+    <ul class="topics">
+      <li class="planned">Spring Security 基础：认证与授权</li>
+      <li class="planned">JWT 登录实战</li>
+      <li class="planned">密码加密与权限注解</li>
+    </ul>
+  </section>
+
+  <section class="cat">
+    <div class="section-head"><span class="mono">05</span><h2>进阶特性</h2><div class="line"></div></div>
+    <ul class="topics">
+      <li class="planned">AOP 面向切面编程</li>
+      <li class="planned">定时任务与异步 @Async</li>
+      <li class="planned">消息队列：RabbitMQ / Kafka 入门</li>
+      <li class="planned">Actuator 监控与健康检查</li>
+    </ul>
+  </section>
+
+  <section class="cat">
+    <div class="section-head"><span class="mono">06</span><h2>测试与部署</h2><div class="line"></div></div>
+    <ul class="topics">
+      <li class="planned">单元测试与 MockMvc</li>
+      <li class="planned">打包部署：jar 与 Docker</li>
+      <li class="planned">日志配置与排查</li>
+    </ul>
+  </section>
+
+  <a class="back mono" href="/">← 返回首页</a>
+
+  <footer>
+    <span class="mono dim">© 2026 Red-Forest</span>
+    <span class="mono dim">Built with plain HTML · Hosted on GitHub Pages</span>
+  </footer>
+</div>
+<script>
+(function () {
+  var saved = localStorage.getItem('theme');
+  if (saved) document.documentElement.setAttribute('data-theme', saved);
+  document.getElementById('theme-toggle').addEventListener('click', function () {
+    var root = document.documentElement;
+    var dark = root.getAttribute('data-theme') === 'dark';
+    var next = dark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+  });
+})();
+</script>
+</body>
+</html>
